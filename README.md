@@ -47,8 +47,8 @@ MVJ College of Engineering, Bengaluru
 
 ## 🌐 Connect With Me
 
-- **LinkedIn:** [Add your LinkedIn URL]
-- **GitHub:** [Add your GitHub URL]
+- **LinkedIn:** [https://www.linkedin.com/in/chandan-d-c-803934272]
+- **GitHub:** [https://github.com/Chandan-D-C]
 - **Portfolio:** [Add your live portfolio URL]
 
 ## ⭐ Portfolio
