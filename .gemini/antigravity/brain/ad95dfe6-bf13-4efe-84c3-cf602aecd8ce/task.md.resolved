@@ -1,0 +1,28 @@
+# Prism Routine - Task Checklist
+
+- [x] Planning & Design
+  - [x] Create implementation plan
+  - [x] Get user approval
+- [/] Project Initialization
+  - [/] Initialize Next.js project with Tailwind CSS
+  - [ ] Install dependencies (Framer Motion, @react-three/fiber, recharts, mongoose)
+  - [ ] Setup standard folder structure
+- [ ] Core UI & Theming (Glassmorphism)
+  - [ ] Configure Tailwind theme for dark premium glassmorphism
+  - [ ] Create layout with animated background (gradients/particles)
+  - [ ] Build global interactive 3D Prism component
+- [ ] Backend & Database
+  - [ ] Setup MongoDB connection
+  - [ ] Define Mongoose models (User, Habit)
+  - [ ] Create API routes for CRUD and habit check-ins
+- [ ] Habit Management Dashboard
+  - [ ] Dashboard layout with daily check-in toggles
+  - [ ] Create/Edit habit modal
+  - [ ] Streak and progress indication
+- [ ] Analytics & Progress UI
+  - [ ] 365-day heatmap visualization
+  - [ ] Weekly and monthly progress charts (Recharts)
+- [ ] Advanced & Polish
+  - [ ] AI Insights mockup
+  - [ ] Badges & milestone UI
+  - [ ] Performance tuning & responsiveness verified

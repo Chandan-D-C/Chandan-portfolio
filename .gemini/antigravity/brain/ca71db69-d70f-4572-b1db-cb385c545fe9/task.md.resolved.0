@@ -1,0 +1,8 @@
+# Task Plan: Time Series Analysis Dashboard
+
+- [ ] Setup Streamlit Application Structure & Theming
+- [ ] Implement Data Loading and Sidebar Filters
+- [ ] Build EDA Section (Candlestick, Volume, Decomposition)
+- [ ] Implement Forecasting Models & Caching (ARIMA, SARIMA, Prophet, LSTM)
+- [ ] Build Model Evaluation Section (Metrics Comparison)
+- [ ] Add Advanced Features (File Upload, CSV Download)

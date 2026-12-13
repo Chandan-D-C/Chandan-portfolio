@@ -1,0 +1,11 @@
+# Task: Interact with Streamlit app and report errors
+
+## Plan
+1. [ ] Open `http://localhost:8501`.
+2. [ ] Wait for the page to load and check for initial errors.
+3. [ ] Find and click 'Run Models & Forecast' button in the sidebar.
+4. [ ] Observe the page for any Python or Streamlit errors.
+5. [ ] Report findings.
+
+## Progress
+- Initialized scratchpad.

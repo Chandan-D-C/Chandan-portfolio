@@ -1,0 +1,49 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Configuration
+[0] (98,197)<label class='st-emotion-cache-1s2v671 e1kt9bl70' />
+	Upload Stock Data (CSV)
+[1] (98,310)<section aria-label='Upload Stock Data (CSV)' class='st-emotion-cache-h2yu1l ewslnz90' role='presentation' />
+	[2] (98,277)<div  />
+		[3] (73,277)<div  />
+			[4] (73,259)<span >Drag and drop
+file
+here />
+			[5] (73,297)<span >Limit 200MB per file
+• CSV />
+	[6] (58,351)<span  />
+		[7] (58,351)<button class='st-emotion-cache-18b91qn e1mwqyj92'>Browse files />
+[8] (98,438)<label class='st-emotion-cache-1s2v671 e1kt9bl70' />
+	Select Company:
+[9] (98,488)<div  />
+	[10] (98,488)<div  />
+		[11] (87,488)<div  />
+			[12] (30,488)<div >AAL />
+			[13] (40,488)<div  />
+				[14] (40,488)<input aria-label='Selected AAL. Select Company:' class='st-du st-af st-cj st-dv st-ai st-aj st-cf st-ep st-f0 st-c4 st-cr st-ei st-ej st-ek st-el st-ay st-eg st-em st-ar st-as st-b6 st-b5 st-cu st-cw st-ct st-cv' role='combobox' />
+		[15] (171,488)<div  />
+[16] (98,553)<label class='st-emotion-cache-1s2v671 e1kt9bl70' />
+	Train Fraction
+[17] (98,603)<div  />
+	[18] (98,603)<div  />
+		[19] (98,603)<div  />
+			[20] (124,603)<div aria-label='Train Fraction' class='st-emotion-cache-11xx4re e16ozfla1' role='slider' />
+				0.80
+Dataset Rows: 1259
+Train Size: 1007 | Test Size: 252
+[21] (197,500)<div  />
+	[22] (197,500)<div  />
+[23] (949,41)<button class='st-emotion-cache-egm30d e1mwqyj914' />
+	[24] (949,41)<div  />
+		[25] (949,41)<span >Deploy />
+[26] (979,41)<span  />
+	[27] (979,41)<button class='st-emotion-cache-1aplgmp e1mwqyj915' />
+[28] (598,500)<section class='stMain st-emotion-cache-4rsbii e1td4qo61' scrollable='true' />
+	Time Series Analysis And Forecasting For Stock Market
+	Exploratory Data Analysis: AAL
+	[29] (941,718)<div  />
+	[30] (931,762)<button aria-label='Fullscreen' class='st-emotion-cache-18ac3gt e1mwqyj920' />
+
+</current_dom>

@@ -1,0 +1,11 @@
+# Task Progress
+- [x] Check Streamlit app status: App is running, but initial ModuleNotFoundError was cleared by refresh and waiting.
+- [/] Upload file: Attempted clicking "Browse files" and typing path, but not yet successful.
+- [ ] Run Seasonal Decomposition
+- [ ] Run ARIMA
+- [ ] Observe and report results.
+
+## Observations
+- App loaded after 15-20 seconds.
+- CSV upload is required to proceed.
+- `dummy_stock.csv` is at [C:\Users\Dell\.gemini\antigravity\brain\6eac1724-2da5-432c-8f41-f3233498f80b\TimeSeriesForecasting\dummy_stock.csv](file:///Users/Dell/.gemini/antigravity/brain/6eac1724-2da5-432c-8f41-f3233498f80b/TimeSeriesForecasting/dummy_stock.csv).

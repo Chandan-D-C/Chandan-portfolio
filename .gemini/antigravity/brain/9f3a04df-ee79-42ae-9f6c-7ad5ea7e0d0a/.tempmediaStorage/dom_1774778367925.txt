@@ -1,0 +1,88 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (143,500)<div class='st-emotion-cache-155jwzh e9ic3ti2' scrollable='true' />
+	Data Configuration
+	[1] (143,202)<label class='st-emotion-cache-1s2v671 e1kt9bl70' />
+		Upload Custom Dataset (CSV)
+	[2] (143,317)<section aria-label='Upload Custom Dataset (CSV)' class='st-emotion-cache-h2yu1l ewslnz90' role='presentation' />
+		[3] (143,283)<div  />
+			[4] (107,283)<div  />
+				[5] (107,264)<span >Drag and drop
+file
+here />
+				[6] (107,304)<span >Limit 200MB per file
+• CSV />
+		[7] (85,359)<span  />
+			[8] (85,359)<button class='st-emotion-cache-18b91qn e1mwqyj92'>Browse files />
+	[9] (143,448)<label class='st-emotion-cache-1s2v671 e1kt9bl70' />
+		Select Company Ticker
+	[10] (143,499)<div  />
+		[11] (143,499)<div  />
+			[12] (128,499)<div  />
+				[13] (48,499)<div >AAPL />
+				[14] (67,499)<div  />
+					[15] (67,499)<input aria-label='Selected AAPL. Select Company Ticker' class='st-cc st-cd st-br st-cf st-bt st-bu st-c1 st-dk st-e6 st-db st-be st-b9 st-ba st-bb st-bc st-dg st-de st-bi st-aw st-ax st-au st-av st-b2 st-b4 st-b1 st-b3' role='combobox' />
+			[16] (250,499)<div  />
+	Visualization Date Range
+	[17] (143,635)<label class='st-emotion-cache-1s2v671 e1kt9bl70' />
+		Start Date
+	[18] (143,686)<div  />
+		[19] (141,686)<input aria-label='Select a date.' class='st-ay st-df st-b5 st-b7 st-b6 st-b8 st-b9 st-bb st-ba st-bc st-bi st-cg st-e1 st-db st-cn st-e2 st-d5 st-d6 st-d7 st-d8 st-cc st-cd st-ce st-cf st-bt st-bu st-c1 st-e3 st-e4' placeholder='YYYY/MM/DD' />
+	Press the down arrow key to interact with the calendar and select a date. Press the escape button to close the calendar.
+	Selected date is 2013/02/08. Select the second date.
+	[20] (143,753)<label class='st-emotion-cache-1s2v671 e1kt9bl70' />
+		End Date
+	[21] (143,803)<div  />
+		[22] (141,803)<input aria-label='Select a date.' class='st-ay st-df st-b5 st-b7 st-b6 st-b8 st-b9 st-bb st-ba st-bc st-bi st-cg st-e1 st-db st-cn st-e2 st-d5 st-d6 st-d7 st-d8 st-cc st-cd st-ce st-cf st-bt st-bu st-c1 st-e3 st-e4' placeholder='YYYY/MM/DD' />
+	Press the down arrow key to interact with the calendar and select a date. Press the escape button to close the calendar.
+	Selected date is 2018/02/07. Select the second date.
+	Forecast Settings
+	[23] (143,949)<label class='st-emotion-cache-1s2v671 e1kt9bl70' />
+		Forecast Horizon (Days)
+	30
+[24] (288,500)<div  />
+	[25] (288,500)<div  />
+[26] (925,42)<button class='st-emotion-cache-egm30d e1mwqyj914' />
+	[27] (925,42)<div  />
+		[28] (925,42)<span >Deploy />
+[29] (970,42)<span  />
+	[30] (970,41)<button class='st-emotion-cache-1aplgmp e1mwqyj915' />
+[31] (644,500)<section class='stMain st-emotion-cache-4rsbii e1td4qo61' scrollable='true' />
+	⚡ Stock Market Price Forecasting using Time Series Analysis and Deep Learning
+	Advanced Stock Market Analysis & Deep Learning Predictions utilizing ARIMA, SARIMA, Prophet, and LSTM.
+	📊 Market Overview: AAPL
+	[32] (426,645)<label class='st-emotion-cache-15jn9ue e132k71j4' />
+		Latest Close
+	$159.54
+	-3.49 (-2.14%)
+	[33] (568,645)<label class='st-emotion-cache-15jn9ue e132k71j4' />
+		Open
+	$163.09
+	[34] (709,645)<label class='st-emotion-cache-15jn9ue e132k71j4' />
+		High / Low
+	163.40 /
+	159.07
+	[35] (851,645)<label class='st-emotion-cache-15jn9ue e132k71j4' />
+		Volume
+	51,608,580
+	[36] (424,920)<button class='st-as st-at st-au st-av st-aw st-ax st-ay st-az st-b0 st-b1 st-b2 st-b3 st-b4 st-b5 st-b6 st-b7 st-b8 st-b9 st-ba st-bb st-bc st-bd st-be st-bf st-bg st-bh st-bi st-bj st-bk st-bl st-bm st-bn st-bo st-bp st-bq st-br st-bs st-bt st-bu st-bv st-bw st-bx st-by st-bz st-c0' id='tabs-bui2-tab-0' role='tab' />
+		[37] (424,920)<div  />
+			[38] (424,920)<p >Candlestick & Volume />
+	[39] (550,920)<button class='st-as st-at st-au st-av st-aw st-ax st-ay st-az st-b0 st-b1 st-b2 st-b3 st-b4 st-b5 st-b6 st-b7 st-b8 st-b9 st-ba st-bb st-bc st-c1 st-be st-bf st-bg st-bh st-bi st-bj st-bk st-bl st-bm st-bn st-bo st-bp st-bq st-br st-bs st-bt st-bu st-bv st-bw st-bx st-by st-bz st-c0' id='tabs-bui2-tab-1' role='tab' />
+		[40] (550,920)<div  />
+			[41] (550,920)<p >Time Series Trend />
+	[42] (684,920)<button class='st-as st-at st-au st-av st-aw st-ax st-ay st-az st-b0 st-b1 st-b2 st-b3 st-b4 st-b5 st-b6 st-b7 st-b8 st-b9 st-ba st-bb st-bc st-c1 st-be st-bf st-bg st-bh st-bi st-bj st-bk st-bl st-bm st-bn st-bo st-bp st-bq st-br st-bs st-bt st-bu st-bv st-bw st-bx st-by st-bz st-c0' id='tabs-bui2-tab-2' role='tab' />
+		[43] (684,920)<div  />
+			[44] (684,920)<p >Seasonal Decomposition />
+	[45] (717,992)<button aria-label='Download plot as a PNG' class='modebar-btn' />
+	[46] (748,992)<button aria-label='Zoom' class='modebar-btn active' />
+	[47] (771,992)<button aria-label='Pan' class='modebar-btn' />
+	[48] (801,992)<button aria-label='Zoom in' class='modebar-btn' />
+	[49] (824,992)<button aria-label='Zoom out' class='modebar-btn' />
+	[50] (847,992)<button aria-label='Autoscale' class='modebar-btn' />
+	[51] (870,992)<button aria-label='Reset axes' class='modebar-btn' />
+	[52] (901,992)<button aria-label='Fullscreen' class='modebar-btn' />
+
+</current_dom>
