@@ -39,7 +39,7 @@ const revealEls=document.querySelectorAll('.reveal,.stagger');
 const io=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});
 revealEls.forEach(el=>io.observe(el));
 
-const RESUME_URL='Chandan_DC_Resume.pdf';
+const RESUME_URL = 'Chandan_D_C_Resume.pdf';
 const downloadIds=['resumeHeroLink','resumeCtaDownload'];
 [document.getElementById('resumeNavLink'),document.getElementById('resumeMobileLink'),document.getElementById('resumeHeroLink'),document.getElementById('resumeCtaDownload'),document.getElementById('resumeCtaView')].forEach(el=>{
   if(!el)return;
